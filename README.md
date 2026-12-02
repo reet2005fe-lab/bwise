@@ -1,4 +1,9 @@
-<p align="center"><img src="logo/bwise-logo.png" alt="bwise" width="240"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo/bwise-logo-on-dark.svg">
+    <img src="logo/bwise-logo.svg" alt="bwise by be bodywise" width="280">
+  </picture>
+</p>
 
 # bwise
 
